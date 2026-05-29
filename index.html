@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For My Love 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>For My love ❤️ </h1>
+
+    <!-- background circle + scene -->
+    <div class="flower-bg">
+      <div class="scene" aria-label="3D Lily Flower" role="img">
+        <div class="lily3d" id="lily">
+          <div class="shadow"></div>
+          <div class="stem"></div>
+
+          <!-- petals -->
+          <div class="petal-wrap" style="--angle:0;   --z:30"><div class="petal"></div></div>
+          <div class="petal-wrap" style="--angle:72;  --z:26"><div class="petal"></div></div>
+          <div class="petal-wrap" style="--angle:144; --z:22"><div class="petal"></div></div>
+          <div class="petal-wrap" style="--angle:216; --z:18"><div class="petal"></div></div>
+          <div class="petal-wrap" style="--angle:288; --z:14"><div class="petal"></div></div>
+
+          <!-- back petals -->
+          <div class="petal-wrap back" style="--angle:36;  --z:-6"><div class="petal small"></div></div>
+          <div class="petal-wrap back" style="--angle:108; --z:-10"><div class="petal small"></div></div>
+          <div class="petal-wrap back" style="--angle:180; --z:-14"><div class="petal small"></div></div>
+          <div class="petal-wrap back" style="--angle:252; --z:-18"><div class="petal small"></div></div>
+          <div class="petal-wrap back" style="--angle:324; --z:-22"><div class="petal small"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <p id="loveMessage">I love you 🤍</p>
+
+    <button id="bloomBtn" type="button" aria-pressed="false">Open Lily</button>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
